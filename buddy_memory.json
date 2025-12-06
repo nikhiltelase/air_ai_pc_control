@@ -1,0 +1,26 @@
+{
+  "patterns": {
+    "कैसे हो": {
+      "count": 1,
+      "action": "chat"
+    },
+    "ओके ठीक है तो तुम क्या क्या कर सकते हो और कैसे कैसे कर सकते हो यह सब बताइए": {
+      "count": 1,
+      "action": "chat"
+    },
+    "सिस्टम वॉइस क्या कर सकते हो तुम": {
+      "count": 1,
+      "action": "chat"
+    },
+    "क्लोज युटुब": {
+      "count": 1,
+      "action": "hotkey"
+    }
+  },
+  "commands": {},
+  "preferences": {
+    "language": "hindi",
+    "response_style": "short",
+    "favorite_apps": []
+  }
+}
